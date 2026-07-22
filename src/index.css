@@ -1,0 +1,74 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --color-brand-50: #eef1ff;
+  --color-brand-100: #e0e6ff;
+  --color-brand-200: #c6d0ff;
+  --color-brand-300: #a3b2ff;
+  --color-brand-400: #7e8dfb;
+  --color-brand-500: #6172f3;
+  --color-brand-600: #4f6ef7;
+  --color-brand-700: #4257d9;
+  --color-brand-800: #3746b0;
+  --color-brand-900: #2f3d8c;
+  --color-tag-bg: #fff4e5;
+  --color-tag-border: #f6c790;
+  --color-tag-text: #c2761a;
+  --color-surface: #f5f7fb;
+  --color-ink: #1f2733;
+  --color-sidebar: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--color-surface);
+  color: #0f172a;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button:not(:disabled),
+[role='button']:not([aria-disabled='true']),
+a[href],
+select:not(:disabled),
+label:has(input[type='checkbox']),
+label:has(input[type='radio']),
+input[type='checkbox']:not(:disabled),
+input[type='radio']:not(:disabled),
+summary {
+  cursor: pointer;
+}
+
+button:disabled,
+[aria-disabled='true'] {
+  cursor: not-allowed;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 999px;
+}

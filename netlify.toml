@@ -1,0 +1,10 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# SPA fallback: let React Router handle client-side routes so a hard refresh
+# on e.g. /dashboard or /tests/:id/edit doesn't 404 on the static host.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
